@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tuşla – Türkçe Q klavye</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23314b8f'/><text x='16' y='23' font-family='Segoe UI' font-weight='700' font-size='20' fill='white' text-anchor='middle'>ş</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <button class="logo" id="home"><span>ş</span>Tuşla</button>
+    <button id="back" title="Ders haritası (Esc)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg><b id="crumb"></b></button>
+    <div id="totals"></div>
+    <nav>
+      <span id="tools"></span>
+      <button id="nav-stats">İstatistik</button>
+      <button id="nav-settings">Ayarlar</button>
+    </nav>
+    <div id="panel" hidden></div>
+  </header>
+  <main id="view"></main>
+  <div id="hint" role="status" aria-live="polite"></div>
+  <dialog id="settings"></dialog>
+  <dialog id="lock"></dialog>
+  <script src="lessons.js"></script>
+  <script src="keyboard.js"></script>
+  <script src="art.js"></script>
+  <script src="oyun.js"></script>
+  <script src="analiz.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
